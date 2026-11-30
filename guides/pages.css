@@ -273,3 +273,12 @@ main > .join{margin-top:48px}
 .doc .takeaways.method p, .doc .takeaways.method li{font-size:14.5px}
 .doc .downloads{margin:8px 0 6px 18px}
 @media(max-width:600px){ .doc .chart{padding:10px; overflow-x:auto} .doc .chart svg{min-width:600px} }
+.doc details.howcounted{margin:12px 0 22px; border:1px solid var(--line); border-radius:12px; background:var(--white)}
+.doc details.howcounted summary{cursor:pointer; padding:12px 16px; font-family:var(--font-firs); font-weight:700; color:var(--navy); list-style:none; display:flex; justify-content:space-between; align-items:center}
+.doc details.howcounted summary::-webkit-details-marker{display:none}
+.doc details.howcounted summary::after{content:"+"; color:var(--accent); font-size:18px; line-height:1}
+.doc details.howcounted[open] summary::after{content:"\2212"}
+.doc details.howcounted .hc-body{padding:0 16px 12px; font-size:14.5px}
+.doc .takeaways.cite{background:var(--white); border-color:var(--line-strong)}
+.doc .takeaways.cite li{word-break:break-word}
+.doc .takeaways.edition{background:var(--white)}
